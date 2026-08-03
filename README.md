@@ -6,7 +6,7 @@ This repository contains my Java solutions for LeetCode problems.
 - Java
 
 ## Problems Solved
-- 60+ LeetCode Problems
+- 70+ LeetCode Problems
 
 ## Topics
 - Arrays
